@@ -203,6 +203,7 @@
       width: 100%;
       height: 100%;
       object-fit: cover;
+      object-position: 50% 12%; /* keeps heads in view when a photo is cropped */
       display: block;
       opacity: 0;
       transform: scale(1.03);
@@ -257,6 +258,61 @@
     }
     .btn-order svg { width: 18px; height: 18px; flex-shrink: 0; }
     .btn-order:active { transform: scale(0.97); }
+
+    .card[hidden] { display: none; }
+
+    .chips {
+      display: flex;
+      gap: 8px;
+      overflow-x: auto;
+      margin: 0 calc(var(--gutter) * -1) 14px;
+      padding: 2px var(--gutter);
+      scrollbar-width: none;
+      -webkit-overflow-scrolling: touch;
+    }
+    .chips::-webkit-scrollbar { display: none; }
+    .chips[hidden] { display: none; }
+
+    .chip {
+      flex-shrink: 0;
+      min-height: 44px;
+      padding: 0 18px;
+      border-radius: 50px;
+      border: 1px solid var(--gold-dim);
+      background: var(--white);
+      color: var(--green-deep);
+      font-size: 0.88rem;
+      font-weight: 600;
+      white-space: nowrap;
+      transition: background var(--transition), color var(--transition), border-color var(--transition);
+    }
+    .chip[aria-pressed="true"] {
+      background: var(--green-deep);
+      border-color: var(--green-deep);
+      color: var(--ivory);
+    }
+
+    .count {
+      text-align: center;
+      margin: 0 0 14px;
+      font-size: 0.85rem;
+      color: var(--text-muted);
+    }
+    .count:empty { display: none; }
+
+    .badge {
+      position: absolute;
+      top: 8px;
+      right: 8px;
+      z-index: 1;
+      padding: 2px 10px;
+      border-radius: 50px;
+      background: rgba(14, 43, 35, 0.8);
+      color: var(--ivory);
+      font-size: 0.72rem;
+      font-weight: 600;
+      pointer-events: none;
+    }
 
     .empty {
       display: none;
@@ -406,6 +462,9 @@
       <div class="rule" aria-hidden="true"></div>
     </header>
 
+    <div class="chips" id="chips" role="group" aria-label="التصنيفات" hidden></div>
+    <p class="count" id="count"></p>
+
     <ul class="grid" id="grid" aria-label="قائمة المنتجات"></ul>
 
     <p class="empty" id="empty">سيتم إضافة المنتجات قريباً، تابعنا على حساباتنا.</p>
@@ -435,55 +494,60 @@
     </div>
   </div>
 
+  <script src="assets/products-data.js"></script>
   <script>
     (function () {
       'use strict';
 
-      /* =====================================================
-         EDIT HERE
-         1) Put photos in:  assets/images/
-         2) Add one line per photo below (name is optional).
-            File names are case-sensitive on GitHub Pages:
-            "1.jpg" and "1.JPG" are different files.
-         ===================================================== */
       var WHATSAPP_NUMBER = '966543790991';
 
-      var PRODUCTS = [
-        { src: 'assets/images/1.jpg',  name: 'عباية شرقية بيتي او استقبال' },
-        { src: 'assets/images/2.jpg',  name: '' },
-        { src: 'assets/images/3.jpg',  name: '' },
-        { src: 'assets/images/4.jpg',  name: '' },
-        { src: 'assets/images/5.jpg',  name: '' },
-        { src: 'assets/images/6.jpg',  name: '' },
-        { src: 'assets/images/7.jpg',  name: '' },
-        { src: 'assets/images/8.jpg',  name: '' }
-      ];
-      /* ===================================================== */
+      /* The photo list comes from assets/products-data.js, created by
+         tools/prepare_photos.py. Edit "name" and "cat" there by hand if you
+         want names and category buttons (for example: "جلابيات سوداء"). */
+      var PRODUCTS = (window.PRODUCTS_DATA || []).map(function (p, i) {
+        var full = p.full || p.src || '';
+        return { id: p.id || (i + 1), src: full, thumb: p.thumb || full, name: p.name || '', cat: p.cat || '' };
+      }).filter(function (p) { return p.src; });
 
       var WA_ICON =
         '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.5 3.5A11.9 11.9 0 0 0 12 0C5.4 0 .1 5.3.1 11.9c0 2.1.6 4.1 1.6 5.9L0 24l6.4-1.7a11.9 11.9 0 0 0 5.6 1.4c6.6 0 11.9-5.3 11.9-11.9 0-3.2-1.2-6.2-3.4-8.3zM12 21.7c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.8 1 1-3.7-.2-.4a9.8 9.8 0 0 1-1.5-5.2C2.1 6.5 6.5 2.1 12 2.1c2.6 0 5.1 1 6.9 2.9a9.7 9.7 0 0 1 2.9 6.9c0 5.4-4.4 9.8-9.8 9.8zm5.4-7.3c-.3-.1-1.8-.9-2-1s-.5-.1-.7.1-.8 1-.9 1.2-.3.2-.6.1a8 8 0 0 1-2.4-1.5 9 9 0 0 1-1.6-2c-.2-.3 0-.5.1-.6l.4-.5.3-.5c.1-.2 0-.4 0-.5l-.9-2.1c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4s-1 1-1 2.4 1 2.8 1.2 3c.1.2 2 3.1 4.9 4.3 1.8.8 2.5.8 3.4.7.6-.1 1.8-.7 2-1.4s.3-1.3.2-1.4-.3-.2-.6-.3z"/></svg>';
 
       var grid = document.getElementById('grid');
       var emptyMsg = document.getElementById('empty');
+      var chips = document.getElementById('chips');
+      var countEl = document.getElementById('count');
       var items = [];
       var failed = 0;
+      var activeCat = '';
 
       function waLink(item) {
         var abs = new URL(item.src, location.href).href;
-        var text = 'مرحباً، أريد الاستفسار عن هذا المنتج' + (item.name ? ': ' + item.name : '') + '\n' + abs;
+        var text = 'مرحباً، أريد الاستفسار عن موديل رقم ' + item.id + (item.name ? ' (' + item.name + ')' : '') + '\n' + abs;
         return 'https://wa.me/' + WHATSAPP_NUMBER + '?text=' + encodeURIComponent(text);
+      }
+
+      function updateCount() {
+        var n = items.filter(function (it) { return !it.failed && !it.card.hidden; }).length;
+        countEl.textContent = n ? 'عدد الموديلات: ' + n : '';
       }
 
       function showEmpty() {
         emptyMsg.classList.add('show');
-        if (window.console) console.warn('products.html: no images found. Add photos to assets/images and list them in PRODUCTS.');
+        if (window.console) console.warn('products.html: no photos found. Run tools/prepare_photos.py and upload assets/.');
+      }
+
+      function applyFilter() {
+        items.forEach(function (it) {
+          it.card.hidden = it.failed || (activeCat !== '' && it.cat !== activeCat);
+        });
+        updateCount();
       }
 
       if (!PRODUCTS.length) showEmpty();
 
       /* ---------- build cards ---------- */
       PRODUCTS.forEach(function (p, i) {
-        var item = { src: p.src, name: p.name || '', failed: false, card: null, opener: null };
+        var item = { id: p.id, src: p.src, name: p.name, cat: p.cat, failed: false, card: null };
 
         var li = document.createElement('li');
         li.className = 'card';
@@ -491,10 +555,10 @@
         var thumb = document.createElement('button');
         thumb.type = 'button';
         thumb.className = 'thumb';
-        thumb.setAttribute('aria-label', 'تكبير صورة المنتج ' + (i + 1) + (item.name ? ': ' + item.name : ''));
+        thumb.setAttribute('aria-label', 'تكبير صورة الموديل رقم ' + item.id + (item.name ? ': ' + item.name : ''));
 
         var img = document.createElement('img');
-        img.alt = item.name || ('منتج ' + (i + 1));
+        img.alt = item.name || ('موديل ' + item.id);
         img.loading = i < 4 ? 'eager' : 'lazy';
         img.decoding = 'async';
         img.addEventListener('load', function () { thumb.classList.add('loaded'); });
@@ -502,10 +566,17 @@
           item.failed = true;
           li.remove();
           failed++;
+          updateCount();
           if (failed === PRODUCTS.length) showEmpty();
         });
-        img.src = p.src;
+        img.src = p.thumb;
         thumb.appendChild(img);
+
+        var badge = document.createElement('span');
+        badge.className = 'badge';
+        badge.setAttribute('aria-hidden', 'true');
+        badge.textContent = 'موديل ' + item.id;
+        thumb.appendChild(badge);
 
         var hint = document.createElement('span');
         hint.className = 'zoom-hint';
@@ -536,11 +607,35 @@
         grid.appendChild(li);
 
         item.card = li;
-        item.opener = thumb;
         items.push(item);
 
         thumb.addEventListener('click', function () { openLb(item); });
       });
+
+      updateCount();
+
+      /* ---------- category buttons (only if some products have "cat") ---------- */
+      var cats = [];
+      PRODUCTS.forEach(function (p) { if (p.cat && cats.indexOf(p.cat) < 0) cats.push(p.cat); });
+      if (cats.length) {
+        chips.hidden = false;
+        [''].concat(cats).forEach(function (c) {
+          var b = document.createElement('button');
+          b.type = 'button';
+          b.className = 'chip';
+          b.textContent = c || 'الكل';
+          b.setAttribute('aria-pressed', c === '' ? 'true' : 'false');
+          b.addEventListener('click', function () {
+            activeCat = c;
+            Array.prototype.forEach.call(chips.children, function (x) {
+              x.setAttribute('aria-pressed', x === b ? 'true' : 'false');
+            });
+            applyFilter();
+            window.scrollTo({ top: Math.max(0, chips.getBoundingClientRect().top + window.scrollY - 12), behavior: 'smooth' });
+          });
+          chips.appendChild(b);
+        });
+      }
 
       /* ---------- scroll reveal ---------- */
       var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -582,9 +677,8 @@
 
         function apply() {
           lbImg.src = it.src;
-          lbImg.alt = it.name || '';
-          lbName.textContent = it.name;
-          lbName.style.display = it.name ? '' : 'none';
+          lbImg.alt = it.name || ('موديل ' + it.id);
+          lbName.textContent = 'موديل ' + it.id + (it.name ? ' — ' + it.name : '');
           lbCount.textContent = (i + 1) + ' / ' + visible.length;
           lbOrder.href = waLink(it);
           lbOrder.innerHTML = WA_ICON + '<span>اطلب عبر واتساب</span>';
@@ -605,7 +699,7 @@
       }
 
       function openLb(item) {
-        visible = items.filter(function (x) { return !x.failed; });
+        visible = items.filter(function (x) { return !x.failed && !x.card.hidden; });
         var idx = visible.indexOf(item);
         if (idx < 0) return;
         lastFocus = document.activeElement;
