@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=1200" />
+  <title>OG image 1200x630</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --green-deep: #0E2B23;
+      --green-mid: #1A4035;
+      --ivory: #F6F1E7;
+      --gold: #C9A96E;
+      --gold-soft: #D4B87E;
+    }
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      background: #07120f;
+      font-family: 'IBM Plex Sans Arabic', 'Segoe UI', Tahoma, sans-serif;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 18px;
+      padding: 24px;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* ===== the image: exactly 1200 x 630 ===== */
+    .card {
+      position: relative;
+      width: 1200px;
+      height: 630px;
+      flex-shrink: 0;
+      overflow: hidden;
+      background:
+        radial-gradient(circle at 12% 18%, rgba(201, 169, 110, 0.16), transparent 42%),
+        radial-gradient(circle at 90% 88%, rgba(201, 169, 110, 0.12), transparent 40%),
+        linear-gradient(150deg, var(--green-deep) 0%, var(--green-mid) 100%);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    /* double gold frame */
+    .card::before {
+      content: '';
+      position: absolute;
+      inset: 36px;
+      border: 3px solid var(--gold);
+      pointer-events: none;
+    }
+    .card::after {
+      content: '';
+      position: absolute;
+      inset: 56px;
+      border: 1px solid rgba(201, 169, 110, 0.35);
+      pointer-events: none;
+    }
+
+    /* everything important stays inside the centre 630px square,
+       because WhatsApp crops previews to a square */
+    .content {
+      position: relative;
+      z-index: 1;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+    }
+
+    .logo {
+      width: 128px;
+      height: 128px;
+      border-radius: 50%;
+      background: var(--ivory);
+      border: 4px solid var(--gold);
+      box-shadow: 0 10px 34px rgba(0, 0, 0, 0.35), 0 0 26px rgba(201, 169, 110, 0.35);
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 26px;
+    }
+    .logo img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transform: scale(1.1);
+    }
+    .logo svg { width: 70px; height: 50px; display: none; }
+    .logo.no-img { background: transparent; box-shadow: none; border: 0; }
+    .logo.no-img img { display: none; }
+    .logo.no-img svg { display: block; width: 96px; height: 70px; }
+
+    .title {
+      font-size: 124px;
+      font-weight: 700;
+      line-height: 1.15;
+      color: var(--ivory);
+      letter-spacing: 0;
+    }
+
+    .divider {
+      width: 120px;
+      height: 3px;
+      background: var(--gold);
+      border-radius: 3px;
+      margin: 22px 0 26px;
+    }
+
+    .subtitle {
+      font-size: 46px;
+      font-weight: 600;
+      color: var(--gold-soft);
+      letter-spacing: 0;
+    }
+
+    .tagline {
+      margin-top: 30px;
+      font-size: 28px;
+      font-weight: 400;
+      color: rgba(246, 241, 231, 0.72);
+    }
+
+    /* ===== helper text (outside the card, not captured) ===== */
+    .help {
+      width: 1200px;
+      max-width: 100%;
+      color: #9fb3ab;
+      font: 14px/1.7 system-ui, sans-serif;
+      direction: ltr;
+      text-align: left;
+    }
+    .help b { color: #e8dcc0; }
+    .help code { background: #12251f; padding: 1px 6px; border-radius: 4px; }
+  </style>
+</head>
+<body>
+
+  <div class="card" id="card">
+    <div class="content">
+      <div class="logo" id="logo">
+        <img src="assets/logo.png" alt="" onerror="document.getElementById('logo').classList.add('no-img')" />
+        <!-- fallback hanger icon if logo.png is not found -->
+        <svg viewBox="0 0 100 70" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="#C9A96E" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M50 28 L8 62 H92 Z" />
+          <path d="M50 28 V20 C50 13 60 12 60 6 C60 1 53 -1 49 4" />
+        </svg>
+      </div>
+
+      <h1 class="title">محلات الوليد</h1>
+      <div class="divider"></div>
+      <p class="subtitle">جلابيات مصرية وخليجية</p>
+      <p class="tagline">تابعنا على حساباتنا الرسمية</p>
+    </div>
+  </div>
+
+  <div class="help">
+    <b>How to save it:</b> open this page in Chrome or Edge, press <code>F12</code>, find <code>&lt;div class="card"&gt;</code> in the Elements tab,
+    right-click it, then <b>Capture node screenshot</b>. You get an exact 1200×630 PNG. Rename it <code>og-image.png</code> and put it in the <code>assets</code> folder.
+    Keep the file under about 300 KB (if it is bigger, convert it to JPG at squoosh.app).
+  </div>
+
+</body>
+</html>
