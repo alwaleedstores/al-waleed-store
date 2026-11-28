@@ -21,7 +21,9 @@
     "sameAs": [
       "https://www.snapchat.com/add/wal3663",
       "https://www.instagram.com/w123cool/",
-      "https://www.tiktok.com/@user56094095487178"
+      "https://www.tiktok.com/@user56094095487178",
+      "https://www.facebook.com/share/1CPmtXDJXT/",
+      "https://t.me/alwaleeed_store"
     ]
   }
   </script>
@@ -295,6 +297,48 @@
       z-index: 1;
     }
 
+    .hero-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      min-height: 50px;
+      margin-top: 22px;
+      padding: 0 30px;
+      border-radius: 50px;
+      background: var(--gold);
+      color: var(--green-deep);
+      font-size: 1rem;
+      font-weight: 700;
+      text-decoration: none;
+      box-shadow: 0 8px 22px rgba(0, 0, 0, 0.28);
+      position: relative;
+      z-index: 1;
+      transition: transform var(--transition), background var(--transition), box-shadow var(--transition);
+    }
+
+    .hero-btn svg {
+      width: 18px;
+      height: 18px;
+      transition: transform var(--transition);
+    }
+
+    .hero-btn:active { transform: scale(0.97); }
+
+    .hero-btn:focus-visible {
+      outline: 3px solid var(--ivory);
+      outline-offset: 3px;
+    }
+
+    @media (hover: hover) {
+      .hero-btn:hover {
+        background: var(--gold-soft);
+        transform: translateY(-2px);
+        box-shadow: 0 12px 28px rgba(0, 0, 0, 0.34);
+      }
+      .hero-btn:hover svg { transform: translateX(-4px); }
+    }
+
     /* ========== SECTION TITLES ========== */
     .section-label {
       font-size: 0.85rem;
@@ -341,6 +385,9 @@
       overflow: hidden;
     }
 
+    /* an odd last card spans the full row so the grid has no gap */
+    .social-grid .social-card:last-child:nth-child(odd) { grid-column: 1 / -1; }
+
     .social-card::before {
       content: '';
       position: absolute;
@@ -357,6 +404,8 @@
     .social-card[data-platform="instagram"]::before { background: linear-gradient(90deg, #F58529, #DD2A7B, #8134AF, #515BD4); }
     .social-card[data-platform="tiktok"]::before { background: linear-gradient(90deg, #25F4EE, #FE2C55, #000000); }
     .social-card[data-platform="whatsapp"]::before { background: #25D366; }
+    .social-card[data-platform="facebook"]::before { background: #1877F2; }
+    .social-card[data-platform="telegram"]::before { background: #27A7E7; }
 
     @media (hover: hover) {
       .social-card:hover {
@@ -394,6 +443,10 @@
     .social-card[data-platform="tiktok"] .social-icon { background: #000; }
     .social-card[data-platform="tiktok"] .social-icon svg { fill: #fff; width: 22px; height: 22px; }
     .social-card[data-platform="whatsapp"] .social-icon { background: #25D366; }
+    .social-card[data-platform="facebook"] .social-icon { background: #1877F2; }
+    .social-card[data-platform="facebook"] .social-icon svg { fill: #fff; width: 26px; height: 26px; }
+    .social-card[data-platform="telegram"] .social-icon { background: #27A7E7; }
+    .social-card[data-platform="telegram"] .social-icon svg { fill: #fff; width: 26px; height: 26px; }
     .social-card[data-platform="whatsapp"] .social-icon svg { fill: #fff; width: 24px; height: 24px; }
 
     .social-name {
@@ -826,6 +879,7 @@
     .brand-title    { animation: fade-up 0.7s var(--ease-out) 0.12s backwards; }
     .brand-subtitle { animation: fade-up 0.7s var(--ease-out) 0.2s backwards; }
     .hero           { animation: fade-up 0.8s var(--ease-out) 0.3s backwards; }
+    .hero-btn       { animation: fade-up 0.7s var(--ease-out) 0.55s backwards; }
     .hero-divider   { animation: grow-x 0.8s var(--ease-out) 0.9s backwards; }
     .hero::before   { animation: drift 14s ease-in-out infinite; will-change: transform; }
     .hero::after    { animation: drift 18s ease-in-out infinite reverse; will-change: transform; }
@@ -881,6 +935,10 @@
       <p class="hero-text">
         للجلابيات المصرية والشرقية الأصيلة. تابعنا وتواصل معنا عبر حساباتنا الرسمية — نسعد بخدمتك.
       </p>
+      <a class="hero-btn" href="products.html">
+        <span>رؤية منتجاتنا</span>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+      </a>
       <div class="hero-divider" aria-hidden="true"></div>
     </section>
 
@@ -944,22 +1002,76 @@
           <span class="social-handle">@user56094095487178</span>
         </a>
 
-        <!-- WhatsApp -->
+        <!-- Facebook -->
+        <a
+          href="https://www.facebook.com/share/1CPmtXDJXT/"
+          class="social-card"
+          data-platform="facebook"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="فيسبوك — صفحة محلات الوليد"
+        >
+          <span class="social-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+              <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
+            </svg>
+          </span>
+          <span class="social-name">فيسبوك</span>
+          <span class="social-handle">صفحتنا الرسمية</span>
+        </a>
+
+        <!-- WhatsApp (Saudi) -->
         <a
           href="https://wa.me/qr/R3NCQ7IXXRGUF1"
           class="social-card"
           data-platform="whatsapp"
           target="_blank"
           rel="noopener noreferrer"
-          aria-label="واتساب — تواصل معنا"
+          aria-label="واتساب السعودية — 966543790991"
         >
           <span class="social-icon" aria-hidden="true">
             <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
               <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
             </svg>
           </span>
-          <span class="social-name">واتساب</span>
-          <span class="social-handle">تواصل مباشر</span>
+          <span class="social-name">واتساب السعودية</span>
+          <span class="social-handle">+966 54 379 0991</span>
+        </a>
+
+        <!-- WhatsApp (Egypt) -->
+        <a
+          href="https://wa.me/201066429395"
+          class="social-card"
+          data-platform="whatsapp"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="واتساب مصر — 201066429395"
+        >
+          <span class="social-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+              <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+            </svg>
+          </span>
+          <span class="social-name">واتساب مصر</span>
+          <span class="social-handle">+20 106 642 9395</span>
+        </a>
+
+        <!-- Telegram -->
+        <a
+          href="https://t.me/alwaleeed_store"
+          class="social-card"
+          data-platform="telegram"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="تيليجرام — alwaleeed_store"
+        >
+          <span class="social-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+              <path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/>
+            </svg>
+          </span>
+          <span class="social-name">تيليجرام</span>
+          <span class="social-handle">@alwaleeed_store</span>
         </a>
       </div>
     </section>
@@ -1171,8 +1283,11 @@
           'FN:محلات الوليد',
           'ORG:محلات الوليد',
           'TEL;TYPE=CELL,VOICE:+966543790991',
+          'TEL;TYPE=CELL,VOICE:+201066429395',
           'URL:https://www.instagram.com/w123cool/',
           'URL:https://www.snapchat.com/add/wal3663',
+          'URL:https://www.facebook.com/share/1CPmtXDJXT/',
+          'URL:https://t.me/alwaleeed_store',
           'END:VCARD'
         ];
         return vcfLines.join('\r\n');

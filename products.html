@@ -1,0 +1,671 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>منتجاتنا | محلات الوليد</title>
+  <meta name="description" content="تصفح منتجات محلات الوليد من الجلابيات المصرية والشرقية الأصيلة، واطلب مباشرة عبر واتساب." />
+  <meta name="theme-color" content="#0E2B23" />
+  <link rel="canonical" href="https://alwaleedstores.github.io/al-waleed-store/products.html" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="ar_SA" />
+  <meta property="og:title" content="منتجاتنا | محلات الوليد" />
+  <meta property="og:description" content="تصفح منتجاتنا من الجلابيات المصرية والشرقية الأصيلة، واطلب مباشرة عبر واتساب." />
+  <meta property="og:url" content="https://alwaleedstores.github.io/al-waleed-store/products.html" />
+  <meta property="og:image" content="https://alwaleedstores.github.io/al-waleed-store/assets/og-image.jpg" />
+
+  <link rel="icon" type="image/png" href="assets/favicon-96x96.png" sizes="96x96" />
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link rel="shortcut icon" href="assets/favicon.ico" />
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png" />
+  <link rel="manifest" href="assets/site.webmanifest" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --green-deep: #0E2B23;
+      --green-mid: #1A4035;
+      --ivory: #F6F1E7;
+      --ivory-soft: #FAF7F1;
+      --gold: #C9A96E;
+      --gold-soft: #D4B87E;
+      --gold-dim: rgba(201, 169, 110, 0.25);
+      --gold-text: #7A5F26;
+      --text-dark: #1C1C1C;
+      --text-muted: #6B6560;
+      --white: #FFFFFF;
+      --radius-md: 16px;
+      --radius-lg: 22px;
+      --shadow-soft: 0 4px 20px rgba(14, 43, 35, 0.08);
+      --shadow-card: 0 6px 28px rgba(14, 43, 35, 0.12);
+      --transition: 0.25s ease;
+      --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+      --gutter: 16px;
+      --font: 'IBM Plex Sans Arabic', 'Segoe UI', Tahoma, sans-serif;
+    }
+
+    *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+    html {
+      -webkit-text-size-adjust: 100%;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    body {
+      font-family: var(--font);
+      background: var(--ivory);
+      color: var(--text-dark);
+      line-height: 1.6;
+      min-height: 100vh;
+      min-height: 100dvh;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+
+    body.lb-open { overflow: hidden; }
+
+    a { color: inherit; text-decoration: none; }
+    button { font-family: inherit; cursor: pointer; border: 0; background: none; }
+
+    :focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
+
+    .wrap {
+      width: 100%;
+      max-width: 980px;
+      margin: 0 auto;
+      padding:
+        max(16px, env(safe-area-inset-top))
+        max(var(--gutter), env(safe-area-inset-right))
+        calc(40px + env(safe-area-inset-bottom))
+        max(var(--gutter), env(safe-area-inset-left));
+    }
+
+    /* ========== HEADER ========== */
+    .top {
+      position: relative;
+      overflow: hidden;
+      text-align: center;
+      padding: 30px 20px 28px;
+      border-radius: var(--radius-lg);
+      background: linear-gradient(160deg, var(--green-deep) 0%, var(--green-mid) 100%);
+      box-shadow: var(--shadow-card);
+      margin-bottom: 22px;
+    }
+
+    .top::before {
+      content: '';
+      position: absolute;
+      top: -60px;
+      left: -60px;
+      width: 200px;
+      height: 200px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(201, 169, 110, 0.14), transparent 70%);
+      pointer-events: none;
+    }
+
+    .back {
+      position: absolute;
+      top: 14px;
+      right: 14px;
+      z-index: 2;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      min-height: 44px;
+      padding: 0 16px;
+      border-radius: 50px;
+      border: 1px solid var(--gold-dim);
+      color: var(--ivory);
+      font-size: 0.85rem;
+      font-weight: 500;
+      transition: background var(--transition), border-color var(--transition);
+    }
+    .back svg { width: 16px; height: 16px; }
+    .back:active { background: rgba(246, 241, 231, 0.12); }
+
+    .top-label {
+      position: relative;
+      z-index: 1;
+      margin-top: 46px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: var(--gold);
+    }
+
+    .top h1 {
+      position: relative;
+      z-index: 1;
+      margin-top: 2px;
+      font-size: 1.9rem;
+      font-weight: 700;
+      line-height: 1.3;
+      color: var(--ivory);
+    }
+
+    .top p.sub {
+      position: relative;
+      z-index: 1;
+      margin: 8px auto 0;
+      max-width: 340px;
+      font-size: 0.92rem;
+      color: rgba(246, 241, 231, 0.82);
+    }
+
+    .top .rule {
+      width: 48px;
+      height: 2px;
+      margin: 16px auto 0;
+      background: var(--gold);
+      border-radius: 2px;
+      opacity: 0.6;
+      position: relative;
+      z-index: 1;
+    }
+
+    /* ========== GRID ========== */
+    .grid {
+      list-style: none;
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px;
+    }
+
+    .card {
+      display: flex;
+      flex-direction: column;
+      min-width: 0;
+      background: var(--white);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      box-shadow: var(--shadow-soft);
+      border: 1px solid rgba(14, 43, 35, 0.05);
+    }
+
+    .thumb {
+      position: relative;
+      display: block;
+      width: 100%;
+      aspect-ratio: 3 / 4;
+      overflow: hidden;
+      background: linear-gradient(110deg, #eee7d8 30%, #f7f2e8 50%, #eee7d8 70%);
+      background-size: 200% 100%;
+      animation: shimmer 1.4s linear infinite;
+      cursor: zoom-in;
+    }
+    .thumb.loaded { animation: none; background: var(--ivory-soft); }
+
+    .thumb img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      opacity: 0;
+      transform: scale(1.03);
+      transition: opacity 0.5s ease, transform 0.6s var(--ease-out);
+    }
+    .thumb.loaded img { opacity: 1; transform: none; }
+
+    .zoom-hint {
+      position: absolute;
+      bottom: 8px;
+      left: 8px;
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      background: rgba(14, 43, 35, 0.62);
+      color: var(--ivory);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      pointer-events: none;
+    }
+    .zoom-hint svg { width: 16px; height: 16px; }
+
+    .card-body {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      padding: 10px 10px 12px;
+    }
+
+    .name {
+      font-size: 0.92rem;
+      font-weight: 600;
+      line-height: 1.4;
+      color: var(--green-deep);
+      overflow-wrap: anywhere;
+    }
+
+    .btn-order {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      min-height: 44px;
+      padding: 0 10px;
+      border-radius: 50px;
+      background: #25D366;
+      color: var(--green-deep);
+      font-size: 0.85rem;
+      font-weight: 700;
+      transition: background var(--transition), transform var(--transition);
+    }
+    .btn-order svg { width: 18px; height: 18px; flex-shrink: 0; }
+    .btn-order:active { transform: scale(0.97); }
+
+    .empty {
+      display: none;
+      text-align: center;
+      padding: 50px 20px;
+      color: var(--text-muted);
+      font-size: 0.95rem;
+    }
+    .empty.show { display: block; }
+
+    .foot {
+      margin-top: 30px;
+      text-align: center;
+      font-size: 0.8rem;
+      color: var(--text-muted);
+    }
+
+    /* ========== LIGHTBOX ========== */
+    .lb {
+      position: fixed;
+      inset: 0;
+      z-index: 50;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 14px;
+      padding:
+        max(64px, calc(env(safe-area-inset-top) + 56px))
+        16px
+        max(18px, env(safe-area-inset-bottom));
+      background: rgba(7, 18, 15, 0.97);
+      opacity: 0;
+      visibility: hidden;
+      transition: opacity 0.25s ease, visibility 0s linear 0.25s;
+    }
+    .lb.open { opacity: 1; visibility: visible; transition-delay: 0s; }
+    .lb[hidden] { display: none; }
+
+    .lb-img {
+      max-width: 100%;
+      max-height: calc(100dvh - 190px);
+      max-height: calc(100vh - 190px);
+      max-height: calc(100dvh - 190px - env(safe-area-inset-top) - env(safe-area-inset-bottom));
+      width: auto;
+      height: auto;
+      object-fit: contain;
+      border-radius: 12px;
+      box-shadow: 0 10px 40px rgba(0, 0, 0, 0.5);
+      transition: opacity 0.2s ease;
+    }
+    .lb-img.swap { opacity: 0; }
+
+    .lb-bar {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 10px;
+      width: 100%;
+      max-width: 360px;
+      text-align: center;
+    }
+    .lb-name { color: var(--ivory); font-size: 1rem; font-weight: 600; }
+    .lb-count { color: rgba(246, 241, 231, 0.6); font-size: 0.8rem; direction: ltr; unicode-bidi: isolate; }
+    .lb .btn-order { width: 100%; min-height: 48px; font-size: 0.95rem; }
+
+    .lb-btn {
+      position: absolute;
+      width: 48px;
+      height: 48px;
+      border-radius: 50%;
+      background: rgba(246, 241, 231, 0.12);
+      color: var(--ivory);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: background var(--transition);
+    }
+    .lb-btn svg { width: 22px; height: 22px; }
+    .lb-btn:active { background: rgba(246, 241, 231, 0.26); }
+    .lb-close { top: max(12px, env(safe-area-inset-top)); left: 12px; }
+    .lb-prev, .lb-next { top: 50%; transform: translateY(-50%); }
+    .lb-prev { right: 10px; }
+    .lb-next { left: 10px; }
+
+    /* ========== HOVER (only on devices that hover) ========== */
+    @media (hover: hover) {
+      .card { transition: transform var(--transition), box-shadow var(--transition); }
+      .card:hover { transform: translateY(-3px); box-shadow: var(--shadow-card); }
+      .thumb.loaded:hover img { transform: scale(1.04); }
+      .btn-order:hover { background: #1ebe5a; }
+      .back:hover { background: rgba(246, 241, 231, 0.1); border-color: var(--gold); }
+      .lb-btn:hover { background: rgba(246, 241, 231, 0.22); }
+    }
+
+    /* ========== RESPONSIVE ========== */
+    @media (min-width: 640px) {
+      :root { --gutter: 24px; }
+      .grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+      .top { padding: 36px 28px 32px; }
+      .top h1 { font-size: 2.3rem; }
+    }
+    @media (min-width: 900px) {
+      .grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+    }
+    @media (max-width: 340px) {
+      .btn-order { font-size: 0.78rem; gap: 4px; }
+      .name { font-size: 0.85rem; }
+    }
+
+    /* ========== MOTION ========== */
+    @keyframes shimmer { to { background-position: -200% 0; } }
+    @keyframes fade-up {
+      from { opacity: 0; transform: translateY(18px); }
+      to   { opacity: 1; transform: none; }
+    }
+
+    .top { animation: fade-up 0.7s var(--ease-out) backwards; }
+
+    .reveal { opacity: 0; }
+    .reveal.in {
+      opacity: 1;
+      animation: fade-up 0.55s var(--ease-out) calc(var(--i, 0) * 70ms) backwards;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <main class="wrap">
+    <header class="top">
+      <a class="back" href="index.html" aria-label="العودة إلى الصفحة الرئيسية">
+        <span>الرئيسية</span>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+      </a>
+      <p class="top-label">محلات الوليد</p>
+      <h1>منتجاتنا</h1>
+      <p class="sub">تصفّح مجموعتنا، واضغط على أي صورة لتكبيرها، ثم اطلب مباشرة عبر واتساب.</p>
+      <div class="rule" aria-hidden="true"></div>
+    </header>
+
+    <ul class="grid" id="grid" aria-label="قائمة المنتجات"></ul>
+
+    <p class="empty" id="empty">سيتم إضافة المنتجات قريباً، تابعنا على حساباتنا.</p>
+    <noscript><p class="empty show">يرجى تفعيل جافاسكربت لعرض المنتجات.</p></noscript>
+
+    <p class="foot">© محلات الوليد</p>
+  </main>
+
+  <!-- ===== LIGHTBOX ===== -->
+  <div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="عرض صورة المنتج" hidden>
+    <button class="lb-btn lb-close" id="lbClose" type="button" aria-label="إغلاق">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
+    <button class="lb-btn lb-prev" id="lbPrev" type="button" aria-label="السابق">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
+    </button>
+    <button class="lb-btn lb-next" id="lbNext" type="button" aria-label="التالي">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg>
+    </button>
+
+    <img class="lb-img" id="lbImg" alt="" />
+
+    <div class="lb-bar">
+      <p class="lb-name" id="lbName"></p>
+      <p class="lb-count" id="lbCount"></p>
+      <a class="btn-order" id="lbOrder" href="#" target="_blank" rel="noopener noreferrer"></a>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      'use strict';
+
+      /* =====================================================
+         EDIT HERE
+         1) Put photos in:  assets/images/
+         2) Add one line per photo below (name is optional).
+            File names are case-sensitive on GitHub Pages:
+            "1.jpg" and "1.JPG" are different files.
+         ===================================================== */
+      var WHATSAPP_NUMBER = '966543790991';
+
+      var PRODUCTS = [
+        { src: 'assets/images/1.jpg',  name: 'عباية شرقية بيتي او استقبال' },
+        { src: 'assets/images/2.jpg',  name: '' },
+        { src: 'assets/images/3.jpg',  name: '' },
+        { src: 'assets/images/4.jpg',  name: '' },
+        { src: 'assets/images/5.jpg',  name: '' },
+        { src: 'assets/images/6.jpg',  name: '' },
+        { src: 'assets/images/7.jpg',  name: '' },
+        { src: 'assets/images/8.jpg',  name: '' }
+      ];
+      /* ===================================================== */
+
+      var WA_ICON =
+        '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.5 3.5A11.9 11.9 0 0 0 12 0C5.4 0 .1 5.3.1 11.9c0 2.1.6 4.1 1.6 5.9L0 24l6.4-1.7a11.9 11.9 0 0 0 5.6 1.4c6.6 0 11.9-5.3 11.9-11.9 0-3.2-1.2-6.2-3.4-8.3zM12 21.7c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.8 1 1-3.7-.2-.4a9.8 9.8 0 0 1-1.5-5.2C2.1 6.5 6.5 2.1 12 2.1c2.6 0 5.1 1 6.9 2.9a9.7 9.7 0 0 1 2.9 6.9c0 5.4-4.4 9.8-9.8 9.8zm5.4-7.3c-.3-.1-1.8-.9-2-1s-.5-.1-.7.1-.8 1-.9 1.2-.3.2-.6.1a8 8 0 0 1-2.4-1.5 9 9 0 0 1-1.6-2c-.2-.3 0-.5.1-.6l.4-.5.3-.5c.1-.2 0-.4 0-.5l-.9-2.1c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4s-1 1-1 2.4 1 2.8 1.2 3c.1.2 2 3.1 4.9 4.3 1.8.8 2.5.8 3.4.7.6-.1 1.8-.7 2-1.4s.3-1.3.2-1.4-.3-.2-.6-.3z"/></svg>';
+
+      var grid = document.getElementById('grid');
+      var emptyMsg = document.getElementById('empty');
+      var items = [];
+      var failed = 0;
+
+      function waLink(item) {
+        var abs = new URL(item.src, location.href).href;
+        var text = 'مرحباً، أريد الاستفسار عن هذا المنتج' + (item.name ? ': ' + item.name : '') + '\n' + abs;
+        return 'https://wa.me/' + WHATSAPP_NUMBER + '?text=' + encodeURIComponent(text);
+      }
+
+      function showEmpty() {
+        emptyMsg.classList.add('show');
+        if (window.console) console.warn('products.html: no images found. Add photos to assets/images and list them in PRODUCTS.');
+      }
+
+      if (!PRODUCTS.length) showEmpty();
+
+      /* ---------- build cards ---------- */
+      PRODUCTS.forEach(function (p, i) {
+        var item = { src: p.src, name: p.name || '', failed: false, card: null, opener: null };
+
+        var li = document.createElement('li');
+        li.className = 'card';
+
+        var thumb = document.createElement('button');
+        thumb.type = 'button';
+        thumb.className = 'thumb';
+        thumb.setAttribute('aria-label', 'تكبير صورة المنتج ' + (i + 1) + (item.name ? ': ' + item.name : ''));
+
+        var img = document.createElement('img');
+        img.alt = item.name || ('منتج ' + (i + 1));
+        img.loading = i < 4 ? 'eager' : 'lazy';
+        img.decoding = 'async';
+        img.addEventListener('load', function () { thumb.classList.add('loaded'); });
+        img.addEventListener('error', function () {
+          item.failed = true;
+          li.remove();
+          failed++;
+          if (failed === PRODUCTS.length) showEmpty();
+        });
+        img.src = p.src;
+        thumb.appendChild(img);
+
+        var hint = document.createElement('span');
+        hint.className = 'zoom-hint';
+        hint.setAttribute('aria-hidden', 'true');
+        hint.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3M11 8v6M8 11h6"/></svg>';
+        thumb.appendChild(hint);
+
+        var body = document.createElement('div');
+        body.className = 'card-body';
+
+        if (item.name) {
+          var nm = document.createElement('p');
+          nm.className = 'name';
+          nm.textContent = item.name;
+          body.appendChild(nm);
+        }
+
+        var order = document.createElement('a');
+        order.className = 'btn-order';
+        order.href = waLink(item);
+        order.target = '_blank';
+        order.rel = 'noopener noreferrer';
+        order.innerHTML = WA_ICON + '<span>اطلب عبر واتساب</span>';
+        body.appendChild(order);
+
+        li.appendChild(thumb);
+        li.appendChild(body);
+        grid.appendChild(li);
+
+        item.card = li;
+        item.opener = thumb;
+        items.push(item);
+
+        thumb.addEventListener('click', function () { openLb(item); });
+      });
+
+      /* ---------- scroll reveal ---------- */
+      var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      if ('IntersectionObserver' in window && !reduceMotion) {
+        var io = new IntersectionObserver(function (entries) {
+          entries.forEach(function (e) {
+            if (e.isIntersecting) {
+              e.target.classList.add('in');
+              io.unobserve(e.target);
+            }
+          });
+        }, { threshold: 0.08, rootMargin: '0px 0px -20px 0px' });
+
+        items.forEach(function (it, i) {
+          it.card.classList.add('reveal');
+          it.card.style.setProperty('--i', i % 8);
+          io.observe(it.card);
+        });
+      }
+
+      /* ---------- lightbox ---------- */
+      var lb = document.getElementById('lb');
+      var lbImg = document.getElementById('lbImg');
+      var lbName = document.getElementById('lbName');
+      var lbCount = document.getElementById('lbCount');
+      var lbOrder = document.getElementById('lbOrder');
+      var lbClose = document.getElementById('lbClose');
+      var lbPrev = document.getElementById('lbPrev');
+      var lbNext = document.getElementById('lbNext');
+
+      var visible = [];
+      var current = 0;
+      var lastFocus = null;
+
+      function show(i, animate) {
+        var it = visible[i];
+        if (!it) return;
+        current = i;
+
+        function apply() {
+          lbImg.src = it.src;
+          lbImg.alt = it.name || '';
+          lbName.textContent = it.name;
+          lbName.style.display = it.name ? '' : 'none';
+          lbCount.textContent = (i + 1) + ' / ' + visible.length;
+          lbOrder.href = waLink(it);
+          lbOrder.innerHTML = WA_ICON + '<span>اطلب عبر واتساب</span>';
+          lbImg.classList.remove('swap');
+        }
+
+        if (animate) {
+          lbImg.classList.add('swap');
+          setTimeout(apply, 120);
+        } else {
+          apply();
+        }
+
+        // warm up the neighbours
+        [i - 1, i + 1].forEach(function (n) {
+          if (visible[n]) { var pre = new Image(); pre.src = visible[n].src; }
+        });
+      }
+
+      function openLb(item) {
+        visible = items.filter(function (x) { return !x.failed; });
+        var idx = visible.indexOf(item);
+        if (idx < 0) return;
+        lastFocus = document.activeElement;
+        var multi = visible.length > 1;
+        lbPrev.style.display = multi ? '' : 'none';
+        lbNext.style.display = multi ? '' : 'none';
+        lbCount.style.display = multi ? '' : 'none';
+        show(idx, false);
+        lb.hidden = false;
+        document.body.classList.add('lb-open');
+        requestAnimationFrame(function () { lb.classList.add('open'); lbClose.focus(); });
+      }
+
+      function closeLb() {
+        lb.classList.remove('open');
+        document.body.classList.remove('lb-open');
+        setTimeout(function () { lb.hidden = true; lbImg.removeAttribute('src'); }, 260);
+        if (lastFocus && lastFocus.focus) lastFocus.focus();
+      }
+
+      function step(d) {
+        if (visible.length < 2) return;
+        show((current + d + visible.length) % visible.length, true);
+      }
+
+      lbClose.addEventListener('click', closeLb);
+      lbPrev.addEventListener('click', function () { step(-1); });
+      lbNext.addEventListener('click', function () { step(1); });
+      lb.addEventListener('click', function (e) {
+        if (e.target === lb) closeLb();
+      });
+
+      document.addEventListener('keydown', function (e) {
+        if (lb.hidden || !lb.classList.contains('open')) return;
+        if (e.key === 'Escape') closeLb();
+        // page is right-to-left: left arrow = next, right arrow = previous
+        else if (e.key === 'ArrowLeft') step(1);
+        else if (e.key === 'ArrowRight') step(-1);
+        else if (e.key === 'Tab') {
+          var f = Array.prototype.filter.call(lb.querySelectorAll('button, a[href]'), function (el) {
+            return el.offsetParent !== null;
+          });
+          if (!f.length) return;
+          var first = f[0], last = f[f.length - 1];
+          if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+          else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+        }
+      });
+
+      // swipe
+      var startX = null;
+      lb.addEventListener('touchstart', function (e) { startX = e.changedTouches[0].clientX; }, { passive: true });
+      lb.addEventListener('touchend', function (e) {
+        if (startX === null) return;
+        var dx = e.changedTouches[0].clientX - startX;
+        startX = null;
+        if (Math.abs(dx) < 50) return;
+        step(dx < 0 ? 1 : -1); // swipe left = next (RTL)
+      }, { passive: true });
+    })();
+  </script>
+</body>
+</html>
