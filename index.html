@@ -1206,19 +1206,26 @@
         qrSection.hidden = false;
       }
 
-      // Load the QR library only when it is needed
+      // Load the QR library only when it is needed (local copy first, CDN as backup)
       let qrLibPromise = null;
+      function loadScript(src) {
+        return new Promise(function (resolve, reject) {
+          const s = document.createElement('script');
+          s.src = src;
+          s.async = true;
+          s.onload = resolve;
+          s.onerror = function () { s.remove(); reject(new Error('load failed: ' + src)); };
+          document.head.appendChild(s);
+        });
+      }
       function loadQrLib() {
-        if (window.QRCode) return Promise.resolve();
+        if (window.QRCode && window.QRCode.toCanvas) return Promise.resolve();
         if (!qrLibPromise) {
-          qrLibPromise = new Promise(function (resolve, reject) {
-            const s = document.createElement('script');
-            s.src = 'https://cdn.jsdelivr.net/npm/qrcode@1.5.3/build/qrcode.min.js';
-            s.async = true;
-            s.onload = resolve;
-            s.onerror = function () { qrLibPromise = null; reject(new Error('qr-lib')); };
-            document.head.appendChild(s);
-          });
+          qrLibPromise = loadScript('assets/qrcode.min.js')
+            .catch(function () {
+              return loadScript('https://cdn.jsdelivr.net/npm/qrcode@1.5.3/build/qrcode.min.js');
+            })
+            .catch(function (err) { qrLibPromise = null; throw err; });
         }
         return qrLibPromise;
       }
