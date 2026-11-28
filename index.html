@@ -1,0 +1,1361 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>محلات الوليد | جلابيات مصرية وخليجية</title>
+
+  <!-- SEO -->
+  <meta name="description" content="محلات الوليد — جلابيات مصرية وخليجية أصيلة. تابعنا على سناب شات، إنستغرام، تيك توك، وتواصل معنا عبر واتساب أو الاتصال المباشر." />
+  <meta name="theme-color" content="#0E2B23" />
+  <link rel="preload" as="image" href="assets/logo.png" />
+
+  <!-- Structured data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ClothingStore",
+    "name": "محلات الوليد",
+    "description": "جلابيات مصرية وخليجية أصيلة",
+    "telephone": "+966543790991",
+    "sameAs": [
+      "https://www.snapchat.com/add/wal3663",
+      "https://www.instagram.com/w123cool/",
+      "https://www.tiktok.com/@user56094095487178"
+    ]
+  }
+  </script>
+
+  <!-- ===== Favicon (from realfavicongenerator.net) ===== -->
+  <link rel="icon" type="image/png" href="assets/favicon-96x96.png" sizes="96x96" />
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link rel="shortcut icon" href="assets/favicon.ico" />
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png" />
+  <meta name="apple-mobile-web-app-title" content="محلات الوليد" />
+  <link rel="manifest" href="assets/site.webmanifest" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="محلات الوليد | جلابيات مصرية وخليجية" />
+  <meta property="og:description" content="جلابيات مصرية وخليجية أصيلة. تابعنا وتواصل معنا عبر حساباتنا الرسمية." />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="ar_SA" />
+  <meta property="og:image" content="assets/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="محلات الوليد — جلابيات مصرية وخليجية" />
+  <meta property="og:site_name" content="محلات الوليد" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="محلات الوليد | جلابيات مصرية وخليجية" />
+  <meta name="twitter:description" content="جلابيات مصرية وخليجية أصيلة. تابعنا وتواصل معنا عبر حساباتنا الرسمية." />
+  <meta name="twitter:image" content="assets/og-image.png" />
+  <meta name="twitter:image:alt" content="محلات الوليد — جلابيات مصرية وخليجية" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <style>
+    /* ========== DESIGN SYSTEM ========== */
+    :root {
+      --green-deep: #0E2B23;
+      --green-mid: #1A4035;
+      --green-light: #2A5A4A;
+      --ivory: #F6F1E7;
+      --ivory-soft: #FAF7F1;
+      --gold: #C9A96E;
+      --gold-soft: #D4B87E;
+      --gold-dim: rgba(201, 169, 110, 0.25);
+      --gold-text: #7A5F26; /* darker gold for small text (AA contrast) */
+      --text-dark: #1C1C1C;
+      --text-muted: #6B6560;
+      --white: #FFFFFF;
+      --radius-sm: 10px;
+      --radius-md: 16px;
+      --radius-lg: 22px;
+      --shadow-soft: 0 4px 20px rgba(14, 43, 35, 0.08);
+      --shadow-card: 0 6px 28px rgba(14, 43, 35, 0.10);
+      --transition: 0.25s ease;
+      --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+      --gutter: 20px;
+      --pad-b: 40px;
+      --font: 'IBM Plex Sans Arabic', 'Segoe UI', Tahoma, sans-serif;
+    }
+
+    *,
+    *::before,
+    *::after {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      -webkit-text-size-adjust: 100%;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    body {
+      font-family: var(--font);
+      background-color: var(--ivory);
+      color: var(--text-dark);
+      min-height: 100vh;
+      min-height: 100dvh;
+      overflow-x: hidden;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    img,
+    svg {
+      display: block;
+      max-width: 100%;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button {
+      font-family: inherit;
+      cursor: pointer;
+      border: none;
+      background: none;
+    }
+
+    :focus-visible {
+      outline: 2px solid var(--gold);
+      outline-offset: 3px;
+      border-radius: 4px;
+    }
+
+    ::selection {
+      background: var(--gold);
+      color: var(--green-deep);
+    }
+
+    /* ========== LAYOUT ========== */
+    .page-wrapper {
+      width: 100%;
+      max-width: 540px;
+      margin: 0 auto;
+      padding: 0 max(var(--gutter), env(safe-area-inset-right)) calc(var(--pad-b) + env(safe-area-inset-bottom)) max(var(--gutter), env(safe-area-inset-left));
+    }
+
+    /* ========== HEADER ========== */
+    .brand-header {
+      text-align: center;
+      padding: 40px 0 16px;
+    }
+    .brand-logo {
+      width: 100px; /* كبرنا الحجم شوية */
+      height: 100px;
+      margin: 0 auto 16px;
+      border-radius: 50%;
+      background: var(--ivory); /* خلفية عاجية زي اللوجو */
+      border: 3px solid var(--gold); /* إطار ذهبي أوضح */
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 8px 25px rgba(14, 43, 35, 0.15), 0 0 15px rgba(201, 169, 110, 0.3);
+      position: relative;
+      overflow: hidden;
+      transition: transform 0.3s ease;
+    }
+
+    @media (hover: hover) {
+      .brand-logo:hover {
+      transform: scale(1.05);
+    }
+    }
+
+    .brand-logo img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover; /* دي أهم خاصية عشان الصورة تملأ الدائرة */
+      transform: scale(1.1); /* تكبير بسيط للصورة عشان تتخلص من أي حواف بيضاء */
+      position: relative;
+      z-index: 1;
+    }
+
+    /* إخفاء الأيقونة البديلة لو الصورة اشتغلت */
+    .brand-logo .logo-fallback {
+      display: none;
+      width: 40px;
+      height: 40px;
+      fill: var(--gold);
+      color: var(--gold);
+      position: relative;
+      z-index: 1;
+    }
+
+    .brand-logo img.error {
+      display: none;
+    }
+    
+    .brand-logo img.error + .logo-fallback {
+      display: block;
+    }
+
+    .brand-logo::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(circle at 35% 30%, rgba(201, 169, 110, 0.15), transparent 70%);
+      pointer-events: none;
+    }
+
+
+    .brand-title {
+      font-size: 2rem;
+      font-weight: 700;
+      color: var(--green-deep);
+      letter-spacing: 0; /* letter-spacing breaks Arabic letter joining */
+      line-height: 1.2;
+      margin-bottom: 4px;
+    }
+
+    .brand-subtitle {
+      font-size: 0.95rem;
+      font-weight: 400;
+      color: var(--text-muted);
+    }
+
+    /* ========== HERO ========== */
+    .hero {
+      background: linear-gradient(160deg, var(--green-deep) 0%, var(--green-mid) 100%);
+      border-radius: var(--radius-lg);
+      padding: 38px 24px 32px;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+      box-shadow: var(--shadow-card);
+      margin-bottom: 28px;
+    }
+
+    .hero::before {
+      content: '';
+      position: absolute;
+      top: -60px;
+      left: -60px;
+      width: 200px;
+      height: 200px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(201, 169, 110, 0.12), transparent 70%);
+      pointer-events: none;
+    }
+
+    .hero::after {
+      content: '';
+      position: absolute;
+      bottom: -40px;
+      right: -40px;
+      width: 160px;
+      height: 160px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(201, 169, 110, 0.08), transparent 70%);
+      pointer-events: none;
+    }
+
+    .hero-welcome {
+      font-size: 1.55rem;
+      font-weight: 600;
+      color: var(--ivory);
+      margin-bottom: 10px;
+      position: relative;
+      z-index: 1;
+    }
+
+    .hero-text {
+      font-size: 0.95rem;
+      font-weight: 400;
+      color: rgba(246, 241, 231, 0.82);
+      max-width: 360px;
+      margin: 0 auto;
+      position: relative;
+      z-index: 1;
+      line-height: 1.7;
+    }
+
+    .hero-divider {
+      width: 48px;
+      height: 2px;
+      background: var(--gold);
+      border-radius: 2px;
+      margin: 18px auto 0;
+      opacity: 0.6;
+      position: relative;
+      z-index: 1;
+    }
+
+    /* ========== SECTION TITLES ========== */
+    .section-label {
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: var(--gold-text);
+      text-align: center;
+      margin-bottom: 14px;
+    }
+
+    .section-heading {
+      font-size: 1.25rem;
+      font-weight: 600;
+      color: var(--green-deep);
+      text-align: center;
+      margin-bottom: 6px;
+    }
+
+    /* ========== SOCIAL GRID ========== */
+    .social-section {
+      margin-bottom: 28px;
+    }
+
+    .social-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px;
+      margin-top: 18px;
+    }
+
+    .social-card {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 10px;
+      padding: 22px 14px 18px;
+      text-align: center;
+      min-width: 0;
+      border-radius: var(--radius-md);
+      background: var(--white);
+      border: 1px solid rgba(14, 43, 35, 0.06);
+      box-shadow: var(--shadow-soft);
+      transition: transform var(--transition), box-shadow var(--transition), border-color var(--transition);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .social-card::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 3px;
+      border-radius: 3px 3px 0 0;
+      opacity: 0.85;
+      transition: opacity var(--transition);
+    }
+
+    .social-card[data-platform="snapchat"]::before { background: #FFFC00; }
+    .social-card[data-platform="instagram"]::before { background: linear-gradient(90deg, #F58529, #DD2A7B, #8134AF, #515BD4); }
+    .social-card[data-platform="tiktok"]::before { background: linear-gradient(90deg, #25F4EE, #FE2C55, #000000); }
+    .social-card[data-platform="whatsapp"]::before { background: #25D366; }
+
+    @media (hover: hover) {
+      .social-card:hover {
+      transform: translateY(-3px);
+      box-shadow: var(--shadow-card);
+      border-color: var(--gold-dim);
+    }
+    }
+
+    .social-card:active {
+      transform: translateY(-1px) scale(0.985);
+    }
+
+    .social-icon {
+      width: 44px;
+      height: 44px;
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      transition: transform var(--transition);
+    }
+
+    @media (hover: hover) {
+      .social-card:hover .social-icon {
+      transform: scale(1.06);
+    }
+    }
+
+    .social-card[data-platform="snapchat"] .social-icon { background: #FFFC00; }
+    .social-card[data-platform="snapchat"] .social-icon svg { fill: #1C1C1C; width: 24px; height: 24px; }
+    .social-card[data-platform="instagram"] .social-icon { background: linear-gradient(135deg, #F58529, #DD2A7B, #8134AF); }
+    .social-card[data-platform="instagram"] .social-icon svg { fill: #fff; width: 24px; height: 24px; }
+    .social-card[data-platform="tiktok"] .social-icon { background: #000; }
+    .social-card[data-platform="tiktok"] .social-icon svg { fill: #fff; width: 22px; height: 22px; }
+    .social-card[data-platform="whatsapp"] .social-icon { background: #25D366; }
+    .social-card[data-platform="whatsapp"] .social-icon svg { fill: #fff; width: 24px; height: 24px; }
+
+    .social-name {
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: var(--text-dark);
+      line-height: 1.3;
+    }
+
+    .social-handle {
+      font-size: 0.75rem;
+      color: var(--text-muted);
+      font-weight: 400;
+      direction: ltr;
+      unicode-bidi: isolate;
+      max-width: 100%;
+      overflow-wrap: anywhere;
+      text-align: center;
+    }
+
+    /* ========== CONTACT SECTION ========== */
+    .contact-section {
+      margin-bottom: 28px;
+    }
+
+    .contact-card {
+      background: var(--white);
+      border-radius: var(--radius-md);
+      padding: 24px 20px;
+      box-shadow: var(--shadow-soft);
+      border: 1px solid rgba(14, 43, 35, 0.06);
+    }
+
+    .phone-display {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      margin-bottom: 18px;
+      flex-wrap: wrap;
+    }
+
+    .phone-number {
+      font-size: 1.2rem;
+      font-weight: 600;
+      color: var(--green-deep);
+      direction: ltr;
+      unicode-bidi: embed;
+      letter-spacing: 0.5px;
+    }
+
+    .copy-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 8px 18px;
+      min-height: 44px;
+      border-radius: 50px;
+      background: var(--ivory);
+      color: var(--green-deep);
+      font-size: 0.85rem;
+      font-weight: 500;
+      transition: background var(--transition), color var(--transition);
+      border: 1px solid rgba(14, 43, 35, 0.08);
+    }
+
+    @media (hover: hover) {
+      .copy-btn:hover {
+      background: var(--green-deep);
+      color: var(--ivory);
+    }
+    }
+
+    .copy-btn svg {
+      width: 14px;
+      height: 14px;
+      fill: currentColor;
+    }
+
+    .contact-actions {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 10px;
+    }
+
+    .contact-action {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 14px 10px;
+      min-height: 48px;
+      border-radius: var(--radius-sm);
+      font-size: 0.88rem;
+      font-weight: 600;
+      transition: transform var(--transition), box-shadow var(--transition), background var(--transition);
+      color: #fff;
+    }
+
+    .contact-action:active { transform: scale(0.97); }
+
+    .contact-action--whatsapp { background: #25D366; color: var(--green-deep); box-shadow: 0 3px 12px rgba(37, 211, 102, 0.3); }
+    @media (hover: hover) {
+      .contact-action--whatsapp:hover { background: #1ebe5a; box-shadow: 0 5px 18px rgba(37, 211, 102, 0.4); }
+    }
+    .contact-action--call { background: var(--green-deep); box-shadow: 0 3px 12px rgba(14, 43, 35, 0.25); }
+    @media (hover: hover) {
+      .contact-action--call:hover { background: var(--green-mid); box-shadow: 0 5px 18px rgba(14, 43, 35, 0.35); }
+    }
+    .contact-action--vcf { background: var(--gold); color: var(--green-deep); box-shadow: 0 3px 12px rgba(201, 169, 110, 0.3); grid-column: 1 / -1; }
+    @media (hover: hover) {
+      .contact-action--vcf:hover { background: var(--gold-soft); box-shadow: 0 5px 18px rgba(201, 169, 110, 0.4); }
+    }
+
+    .contact-action svg {
+      width: 18px;
+      height: 18px;
+      fill: currentColor;
+      flex-shrink: 0;
+    }
+
+    /* ========== TOAST ========== */
+    .toast {
+      position: fixed;
+      bottom: calc(24px + env(safe-area-inset-bottom));
+      left: 50%;
+      width: max-content;
+      max-width: calc(100vw - 32px);
+      text-align: center;
+      transform: translateX(-50%) translateY(100px);
+      background: var(--green-deep);
+      color: var(--ivory);
+      padding: 12px 20px;
+      border-radius: 18px;
+      font-size: 0.85rem;
+      font-weight: 500;
+      box-shadow: 0 8px 30px rgba(14, 43, 35, 0.35);
+      opacity: 0;
+      transition: opacity 0.3s ease, transform 0.3s ease;
+      z-index: 999;
+      pointer-events: none;
+      border: 1px solid var(--gold-dim);
+    }
+
+    .toast.show {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+    }
+
+    /* ========== QR SECTION ========== */
+    .qr-section {
+      margin-bottom: 20px;
+    }
+
+    .qr-toggle {
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 12px;
+      border-radius: var(--radius-sm);
+      background: transparent;
+      border: 1.5px dashed rgba(14, 43, 35, 0.15);
+      color: var(--text-muted);
+      font-size: 0.82rem;
+      font-weight: 500;
+      transition: border-color var(--transition), color var(--transition);
+    }
+
+    @media (hover: hover) {
+      .qr-toggle:hover {
+      border-color: var(--gold);
+      color: var(--green-deep);
+    }
+    }
+
+    .qr-toggle svg {
+      width: 16px;
+      height: 16px;
+      fill: currentColor;
+      transition: transform 0.3s ease;
+    }
+
+    .qr-section.open .qr-toggle svg {
+      transform: rotate(180deg);
+    }
+
+    .qr-panel {
+      display: grid;
+      grid-template-rows: 0fr;
+      opacity: 0;
+      visibility: hidden; /* keeps the closed panel out of the tab order */
+      transition: grid-template-rows 0.45s var(--ease-out), opacity 0.3s ease, margin-top 0.3s ease, visibility 0s linear 0.45s;
+    }
+
+    .qr-section.open .qr-panel {
+      grid-template-rows: 1fr;
+      opacity: 1;
+      visibility: visible;
+      margin-top: 14px;
+      transition-delay: 0s;
+    }
+
+    .qr-clip {
+      min-height: 0;
+      overflow: hidden;
+    }
+
+    .qr-inner {
+      background: var(--white);
+      border-radius: var(--radius-md);
+      padding: 20px;
+      border: 1px solid rgba(14, 43, 35, 0.06);
+    }
+
+    .qr-inner p {
+      font-size: 0.82rem;
+      color: var(--text-muted);
+      margin-bottom: 14px;
+      line-height: 1.6;
+    }
+
+    .qr-input-group {
+      display: flex;
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+
+    .qr-input {
+      flex: 1;
+      min-width: 0;
+      padding: 11px 14px;
+      border-radius: var(--radius-sm);
+      border: 1.5px solid rgba(14, 43, 35, 0.12);
+      font-family: var(--font);
+      font-size: 1rem; /* 16px+ stops iOS zoom on focus */
+      color: var(--text-dark);
+      background: var(--ivory-soft);
+      direction: ltr;
+      text-align: left;
+      transition: border-color var(--transition);
+    }
+
+    .qr-input:focus {
+      outline: none;
+      border-color: var(--gold);
+    }
+
+    .qr-input::placeholder {
+      color: #8F877F;
+    }
+
+    .qr-generate-btn {
+      padding: 11px 18px;
+      border-radius: var(--radius-sm);
+      background: var(--green-deep);
+      color: var(--ivory);
+      font-size: 0.82rem;
+      font-weight: 600;
+      white-space: nowrap;
+      transition: background var(--transition);
+    }
+
+    .qr-generate-btn:disabled {
+      opacity: 0.6;
+      cursor: progress;
+    }
+
+    @media (hover: hover) {
+      .qr-generate-btn:hover {
+      background: var(--green-mid);
+    }
+    }
+
+    .qr-preview-area {
+      text-align: center;
+    }
+
+    .qr-canvas-wrap {
+      display: inline-block;
+      padding: 12px;
+      border-radius: var(--radius-sm);
+      background: var(--ivory-soft);
+      border: 1px solid rgba(14, 43, 35, 0.08);
+      margin-bottom: 10px;
+    }
+
+    .qr-canvas-wrap canvas {
+      display: block;
+      border-radius: 6px;
+      width: min(72vw, 280px);
+      height: auto;
+    }
+
+    .qr-actions {
+      display: flex;
+      justify-content: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .qr-download-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 9px 18px;
+      border-radius: 50px;
+      background: var(--gold);
+      color: var(--green-deep);
+      font-size: 0.8rem;
+      font-weight: 600;
+      transition: background var(--transition);
+    }
+
+    @media (hover: hover) {
+      .qr-download-btn:hover {
+      background: var(--gold-soft);
+    }
+    }
+
+    .qr-download-btn svg {
+      width: 14px;
+      height: 14px;
+      fill: currentColor;
+    }
+
+    .qr-hint {
+      font-size: 0.75rem;
+      color: var(--text-muted);
+      margin-top: 8px;
+      line-height: 1.5;
+    }
+
+    .qr-placeholder {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      padding: 20px 0;
+    }
+
+    /* ========== FOOTER ========== */
+    .site-footer {
+      text-align: center;
+      padding: 32px 0 20px;
+      border-top: 1px solid rgba(14, 43, 35, 0.08);
+      margin-top: 10px;
+    }
+
+    .footer-brand {
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: var(--green-deep);
+      margin-bottom: 4px;
+    }
+
+    .footer-message {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      margin-bottom: 10px;
+    }
+
+    .footer-copy {
+      font-size: 0.75rem;
+      color: var(--text-muted);
+    }
+
+    /* ========== UTILITY ========== */
+    .sr-only {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      white-space: nowrap;
+      border: 0;
+    }
+
+    /* ========== RESPONSIVE ========== */
+    @media (max-width: 400px) {
+      :root { --gutter: 14px; --pad-b: 30px; }
+      .brand-title { font-size: 1.7rem; }
+      .hero { padding: 30px 18px 26px; }
+      .hero-welcome { font-size: 1.3rem; }
+      .social-grid { gap: 10px; }
+      .social-card { padding: 18px 10px 14px; }
+      .social-name { font-size: 0.82rem; }
+      .phone-number { font-size: 1.05rem; }
+      .brand-logo { width: 76px; height: 76px; }
+    }
+
+    @media (min-width: 541px) {
+      :root { --gutter: 32px; --pad-b: 50px; }
+      .brand-header { padding: 52px 0 20px; }
+      .brand-title { font-size: 2.3rem; }
+      .hero { padding: 46px 32px 38px; }
+      .hero-welcome { font-size: 1.75rem; }
+      .social-grid { gap: 14px; }
+      .social-card { padding: 26px 18px 22px; }
+      .contact-card { padding: 30px 26px; }
+    }
+
+    @media (max-width: 340px) {
+      .social-name { font-size: 0.78rem; }
+      .social-handle { font-size: 0.7rem; }
+      .contact-action { font-size: 0.82rem; gap: 6px; }
+    }
+
+    /* ========== MOTION ========== */
+    @keyframes fade-up {
+      from { opacity: 0; transform: translateY(18px); }
+      to   { opacity: 1; transform: none; }
+    }
+    @keyframes pop-in {
+      from { opacity: 0; transform: scale(0.8); }
+      to   { opacity: 1; transform: none; }
+    }
+    @keyframes grow-x {
+      from { transform: scaleX(0); }
+      to   { transform: scaleX(1); }
+    }
+    @keyframes drift {
+      0%, 100% { transform: translate3d(0, 0, 0); }
+      50%      { transform: translate3d(18px, 14px, 0); }
+    }
+
+    /* "backwards" fill keeps hover/active transforms working after the entrance ends */
+    .brand-logo     { animation: pop-in 0.7s var(--ease-out) backwards; }
+    .brand-title    { animation: fade-up 0.7s var(--ease-out) 0.12s backwards; }
+    .brand-subtitle { animation: fade-up 0.7s var(--ease-out) 0.2s backwards; }
+    .hero           { animation: fade-up 0.8s var(--ease-out) 0.3s backwards; }
+    .hero-divider   { animation: grow-x 0.8s var(--ease-out) 0.9s backwards; }
+    .hero::before   { animation: drift 14s ease-in-out infinite; will-change: transform; }
+    .hero::after    { animation: drift 18s ease-in-out infinite reverse; will-change: transform; }
+
+    /* scroll reveal (classes are added by JS, so nothing hides if JS fails) */
+    .reveal    { opacity: 0; }
+    .reveal.in { opacity: 1; animation: fade-up 0.6s var(--ease-out) calc(var(--i, 0) * 80ms) backwards; }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+      }
+      @media (hover: hover) {
+        .social-card:hover { transform: none; }
+      }
+      @media (hover: hover) {
+        .social-card:hover .social-icon { transform: none; }
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="page-wrapper">
+
+    <!-- ===== BRAND HEADER ===== -->
+    <header class="brand-header" role="banner">
+      <div class="brand-logo">
+        <img
+          src="assets/logo.png"
+          alt="محلات الوليد — شعار المتجر"
+          width="100"
+          height="100"
+          fetchpriority="high"
+          decoding="async"
+          onerror="this.classList.add('error')"
+        />
+        <!-- SVG fallback monogram -->
+        <svg class="logo-fallback" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <path d="M8 32c0-2 1-4 3-5 2-1 4 0 5 2 1 2 0 4-2 5-2 1-4 0-5-1l-1-1zm6-12c-1-2 0-4 2-5 2-1 4 0 5 2 1 2 0 4-2 5-2 1-4 0-5-2zm6-10c1-2 3-3 5-2 2 1 3 3 2 5-1 2-3 3-5 2-2-1-3-3-2-5zm10 2c2 0 4 1 5 3 1 2 0 4-1 5-2 1-4 0-5-1-1-2 0-4 1-5v-2z" fill="currentColor" opacity="0.95"/>
+        </svg>
+      </div>
+      <h1 class="brand-title">محلات الوليد</h1>
+      <p class="brand-subtitle">جلابيات مصرية وخليجية</p>
+    </header>
+
+    <!-- ===== HERO ===== -->
+    <section class="hero" aria-label="ترحيب">
+      <p class="hero-welcome">أهلاً بك في محلات الوليد</p>
+      <p class="hero-text">
+        جلابيات مصرية وخليجية أصيلة. تابعنا وتواصل معنا عبر حساباتنا الرسمية — نسعد بخدمتك.
+      </p>
+      <div class="hero-divider" aria-hidden="true"></div>
+    </section>
+
+    <!-- ===== SOCIAL MEDIA ===== -->
+    <section class="social-section" aria-labelledby="social-heading">
+      <p class="section-label">تابعنا</p>
+      <h2 id="social-heading" class="section-heading">حساباتنا الرسمية</h2>
+
+      <div class="social-grid">
+        <!-- Snapchat -->
+        <a
+          href="https://www.snapchat.com/add/wal3663"
+          class="social-card"
+          data-platform="snapchat"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="سناب شات — wal3663"
+        >
+          <span class="social-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+              <path d="M12.206.793c.99 0 4.347.276 5.93 3.821.529 1.193.403 3.219.299 4.847l-.003.06c-.012.18-.022.345-.03.51.075.045.203.09.401.09.3-.016.659-.12 1.033-.301.165-.088.344-.104.464-.104.182 0 .359.029.509.09.45.149.734.479.734.838.015.449-.39.839-1.213 1.168-.089.029-.209.075-.344.119-.45.135-1.139.36-1.333.81-.09.224-.061.524.12.868l.015.015c.06.136 1.526 3.475 4.791 4.014.255.044.435.27.42.509 0 .075-.015.149-.045.225-.24.569-1.273.988-3.146 1.271-.059.091-.12.375-.164.57-.029.179-.074.36-.134.553-.076.271-.27.405-.555.405h-.03c-.135 0-.313-.031-.538-.074-.36-.075-.765-.135-1.273-.135-.3 0-.599.015-.913.074-.6.104-1.123.464-1.723.884-.853.599-1.826 1.288-3.294 1.288-.06 0-.119-.015-.18-.015h-.149c-1.468 0-2.427-.675-3.279-1.288-.599-.42-1.107-.779-1.707-.884-.314-.045-.629-.074-.928-.074-.54 0-.958.089-1.272.149-.211.043-.391.074-.54.074-.374 0-.523-.224-.583-.42-.061-.192-.09-.389-.135-.567-.046-.181-.105-.494-.166-.57-1.918-.222-2.95-.642-3.189-1.226-.031-.063-.052-.15-.055-.225-.015-.243.165-.465.42-.509 3.264-.54 4.73-3.879 4.791-4.02l.016-.029c.18-.345.224-.645.119-.869-.195-.434-.884-.658-1.332-.809-.121-.029-.24-.074-.346-.119-1.107-.435-1.257-.93-1.197-1.273.09-.479.674-.793 1.168-.793.146 0 .27.029.383.074.42.194.789.3 1.104.3.234 0 .384-.06.465-.105l-.046-.569c-.098-1.626-.225-3.651.307-4.837C7.392 1.077 10.739.807 11.727.807l.419-.015h.06z"/>
+            </svg>
+          </span>
+          <span class="social-name">سناب شات</span>
+          <span class="social-handle">wal3663</span>
+        </a>
+
+        <!-- Instagram -->
+        <a
+          href="https://www.instagram.com/w123cool/"
+          class="social-card"
+          data-platform="instagram"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="إنستغرام — w123cool"
+        >
+          <span class="social-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+              <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/>
+            </svg>
+          </span>
+          <span class="social-name">إنستغرام</span>
+          <span class="social-handle">w123cool</span>
+        </a>
+
+        <!-- TikTok -->
+        <a
+          href="https://www.tiktok.com/@user56094095487178"
+          class="social-card"
+          data-platform="tiktok"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="تيك توك — user56094095487178"
+        >
+          <span class="social-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+              <path d="M19.59 6.69a4.83 4.83 0 01-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 01-2.88 2.5 2.89 2.89 0 01-2.89-2.89 2.89 2.89 0 012.89-2.89c.28 0 .54.04.79.1v-3.5a6.37 6.37 0 00-.79-.05A6.34 6.34 0 003.15 15.3a6.34 6.34 0 006.34 6.34 6.34 6.34 0 006.34-6.34V9.05a8.16 8.16 0 004.76 1.52v-3.4a4.85 4.85 0 01-1-.48z"/>
+            </svg>
+          </span>
+          <span class="social-name">تيك توك</span>
+          <span class="social-handle">@user56094095487178</span>
+        </a>
+
+        <!-- WhatsApp -->
+        <a
+          href="https://wa.me/qr/R3NCQ7IXXRGUF1"
+          class="social-card"
+          data-platform="whatsapp"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="واتساب — تواصل معنا"
+        >
+          <span class="social-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+              <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+            </svg>
+          </span>
+          <span class="social-name">واتساب</span>
+          <span class="social-handle">تواصل مباشر</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- ===== CONTACT ===== -->
+    <section class="contact-section" aria-labelledby="contact-heading">
+      <p class="section-label">تواصل</p>
+      <h2 id="contact-heading" class="section-heading">اتصل بنا</h2>
+
+      <div class="contact-card">
+        <div class="phone-display">
+          <span class="phone-number" dir="ltr">+966 54 379 0991</span>
+          <button
+            type="button"
+            class="copy-btn"
+            id="copyPhoneBtn"
+            aria-label="نسخ رقم الجوال"
+          >
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+              <path d="M16 1H4c-1.1 0-2 .9-2 2v14h2V3h12V1zm3 4H8c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h11c1.1 0 2-.9 2-2V7c0-1.1-.9-2-2-2zm0 16H8V7h11v14z"/>
+            </svg>
+            نسخ
+          </button>
+        </div>
+
+        <div class="contact-actions">
+          <a
+            href="https://wa.me/qr/R3NCQ7IXXRGUF1"
+            class="contact-action contact-action--whatsapp"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="تواصل عبر واتساب"
+          >
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+              <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+            </svg>
+            واتساب
+          </a>
+
+          <a
+            href="tel:+966543790991"
+            class="contact-action contact-action--call"
+            aria-label="اتصال مباشر بالجوال"
+          >
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+              <path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/>
+            </svg>
+            اتصال مباشر
+          </a>
+
+          <button
+            type="button"
+            class="contact-action contact-action--vcf"
+            id="saveVcfBtn"
+            aria-label="حفظ جهة الاتصال"
+          >
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+              <path d="M19 12v7H5v-7H3v7c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2v-7h-2zm-6 .67l2.59-2.58L17 11.5l-5 5-5-5 1.41-1.41L11 12.67V3h2v9.67z"/>
+            </svg>
+            حفظ جهة الاتصال
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== QR SECTION ===== -->
+    <section class="qr-section" id="qrSection" aria-labelledby="qr-toggle-btn" hidden>
+      <button
+        type="button"
+        class="qr-toggle"
+        id="qrToggleBtn"
+        aria-expanded="false"
+        aria-controls="qrPanel"
+      >
+        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <path d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6 1.41-1.41z"/>
+        </svg>
+        <span id="qr-toggle-btn">رمز الاستجابة السريعة (للمالك)</span>
+      </button>
+
+      <div class="qr-panel" id="qrPanel" role="region" aria-label="أداة إنشاء رمز QR">
+        <div class="qr-clip">
+        <div class="qr-inner">
+          <p>
+            أدخل رابط الموقع النهائي بعد النشر، ثم اضغط "إنشاء" لتوليد رمز QR عالي الدقة قابل للطباعة.
+            <br>
+            <strong style="color: var(--text-dark);">تنبيه:</strong> يجب توليد الرمز بعد نشر الموقع على الرابط الدائم. لا تستخدم رابطاً محلياً أو مؤقتاً.
+          </p>
+
+          <div class="qr-input-group">
+            <input
+              type="url"
+              inputmode="url"
+              class="qr-input"
+              id="qrUrlInput"
+              placeholder="https://example.com"
+              aria-label="أدخل رابط الموقع"
+              spellcheck="false"
+              autocomplete="off"
+            />
+            <button type="button" class="qr-generate-btn" id="qrGenerateBtn">إنشاء</button>
+          </div>
+
+          <div class="qr-preview-area" id="qrPreviewArea" aria-live="polite">
+            <div class="qr-placeholder" id="qrPlaceholder">أدخل رابطاً صحيحاً لمعاينة الرمز</div>
+            <div id="qrResultWrap" style="display:none;">
+              <div class="qr-canvas-wrap">
+                <canvas id="qrCanvas" width="400" height="400" aria-label="رمز QR للموقع"></canvas>
+              </div>
+              <div class="qr-actions">
+                <button type="button" class="qr-download-btn" id="qrDownloadBtn">
+                  <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M19 12v7H5v-7H3v7c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2v-7h-2zm-6 .67l2.59-2.58L17 11.5l-5 5-5-5 1.41-1.41L11 12.67V3h2v9.67z"/>
+                  </svg>
+                  تحميل الرمز
+                </button>
+              </div>
+              <p class="qr-hint">امسح الرمز للوصول إلى صفحتنا</p>
+            </div>
+          </div>
+        </div>
+      </div>
+        </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="site-footer" role="contentinfo">
+      <p class="footer-brand">محلات الوليد</p>
+      <p class="footer-message">شكراً لثقتكم — ونسعد بخدمتكم دائماً</p>
+      <p class="footer-copy" id="copyrightYear"></p>
+    </footer>
+
+  </div>
+
+  <!-- Toast notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <!-- QR library is loaded on demand (owner tool only) -->
+
+  <script>
+    (function () {
+      'use strict';
+
+      // ===== 1. Copyright Year =====
+      const yearEl = document.getElementById('copyrightYear');
+      if (yearEl) {
+        yearEl.textContent = '\u00A9 ' + new Date().getFullYear() + ' محلات الوليد. جميع الحقوق محفوظة.';
+      }
+
+      // ===== 2. Toast Helper =====
+      const toastEl = document.getElementById('toast');
+      let toastTimer = null;
+
+      function showToast(message) {
+        if (!toastEl) return;
+        toastEl.textContent = message;
+        toastEl.classList.add('show');
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(function () {
+          toastEl.classList.remove('show');
+        }, 2200);
+      }
+
+      // ===== 3. Copy Phone Number =====
+      const copyBtn = document.getElementById('copyPhoneBtn');
+      const PHONE_NUMBER = '+966543790991';
+
+      if (copyBtn) {
+        copyBtn.addEventListener('click', function () {
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(PHONE_NUMBER).then(function () {
+              showToast('تم نسخ رقم الجوال');
+            }).catch(function () {
+              fallbackCopy(PHONE_NUMBER);
+            });
+          } else {
+            fallbackCopy(PHONE_NUMBER);
+          }
+        });
+      }
+
+      function fallbackCopy(text) {
+        const textarea = document.createElement('textarea');
+        textarea.value = text;
+        textarea.style.position = 'fixed';
+        textarea.setAttribute('readonly', '');
+        textarea.style.opacity = '0';
+        textarea.style.pointerEvents = 'none';
+        document.body.appendChild(textarea);
+        textarea.select();
+        textarea.setSelectionRange(0, textarea.value.length);
+        try {
+          document.execCommand('copy');
+          showToast('تم نسخ رقم الجوال');
+        } catch (e) {
+          showToast('تعذر نسخ الرقم');
+        }
+        document.body.removeChild(textarea);
+      }
+
+      // ===== 4. Save VCF Contact =====
+      const vcfBtn = document.getElementById('saveVcfBtn');
+
+      function generateVcf() {
+        const vcfLines = [
+          'BEGIN:VCARD',
+          'VERSION:3.0',
+          'N:;محلات الوليد;;;',
+          'FN:محلات الوليد',
+          'ORG:محلات الوليد',
+          'TEL;TYPE=CELL,VOICE:+966543790991',
+          'URL:https://www.instagram.com/w123cool/',
+          'URL:https://www.snapchat.com/add/wal3663',
+          'END:VCARD'
+        ];
+        return vcfLines.join('\r\n');
+      }
+
+      if (vcfBtn) {
+        vcfBtn.addEventListener('click', function () {
+          try {
+            const vcfContent = generateVcf();
+            const blob = new Blob([vcfContent], { type: 'text/vcard;charset=utf-8' });
+            const url = URL.createObjectURL(blob);
+            const link = document.createElement('a');
+            link.href = url;
+            link.download = 'محلات-الوليد.vcf';
+            document.body.appendChild(link);
+            link.click();
+            document.body.removeChild(link);
+            setTimeout(function () {
+              URL.revokeObjectURL(url);
+            }, 1000);
+            showToast('تم تنزيل جهة الاتصال');
+          } catch (e) {
+            showToast('تعذر حفظ جهة الاتصال');
+          }
+        });
+      }
+
+      // ===== 5. QR Section Toggle =====
+      const qrSection = document.getElementById('qrSection');
+      const qrToggleBtn = document.getElementById('qrToggleBtn');
+
+      // QR tool is for the owner only: open the page with ?owner to show it
+      if (qrSection && /[?&]owner(=|&|$)/.test(location.search)) {
+        qrSection.hidden = false;
+      }
+
+      // Load the QR library only when it is needed
+      let qrLibPromise = null;
+      function loadQrLib() {
+        if (window.QRCode) return Promise.resolve();
+        if (!qrLibPromise) {
+          qrLibPromise = new Promise(function (resolve, reject) {
+            const s = document.createElement('script');
+            s.src = 'https://cdn.jsdelivr.net/npm/qrcode@1.5.3/build/qrcode.min.js';
+            s.async = true;
+            s.onload = resolve;
+            s.onerror = function () { qrLibPromise = null; reject(new Error('qr-lib')); };
+            document.head.appendChild(s);
+          });
+        }
+        return qrLibPromise;
+      }
+
+      if (qrToggleBtn && qrSection) {
+        qrToggleBtn.addEventListener('click', function () {
+          const isOpen = qrSection.classList.toggle('open');
+          qrToggleBtn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+          if (isOpen) {
+            loadQrLib().catch(function () {});
+            const input = document.getElementById('qrUrlInput');
+            // skip autofocus on touch screens so the keyboard doesn't cover the panel
+            if (input && window.matchMedia('(hover: hover)').matches) {
+              setTimeout(function () { input.focus(); }, 450);
+            }
+          }
+        });
+      }
+
+      // ===== 6. QR Generation & Download =====
+      const qrInput = document.getElementById('qrUrlInput');
+      const qrGenerateBtn = document.getElementById('qrGenerateBtn');
+      const qrCanvas = document.getElementById('qrCanvas');
+      const qrDownloadBtn = document.getElementById('qrDownloadBtn');
+      const qrPlaceholder = document.getElementById('qrPlaceholder');
+      const qrResultWrap = document.getElementById('qrResultWrap');
+
+      let currentQrUrl = '';
+
+      function isValidUrl(str) {
+        try {
+          const u = new URL(str);
+          return u.protocol === 'http:' || u.protocol === 'https:';
+        } catch (e) {
+          return false;
+        }
+      }
+
+      const QR_OPTS = {
+        margin: 3,
+        color: { dark: '#0E2B23', light: '#FFFFFF' },
+        errorCorrectionLevel: 'H'
+      };
+
+      function generateQr() {
+        const raw = (qrInput.value || '').trim();
+        if (!raw) {
+          showToast('يرجى إدخال رابط الموقع أولاً');
+          return;
+        }
+        if (!isValidUrl(raw)) {
+          showToast('يرجى إدخال رابط صحيح يبدأ بـ http أو https');
+          return;
+        }
+
+        qrGenerateBtn.disabled = true;
+        loadQrLib().then(function () {
+          QRCode.toCanvas(qrCanvas, raw, Object.assign({ width: 400 }, QR_OPTS), function (error) {
+            qrGenerateBtn.disabled = false;
+            if (error) {
+              showToast('تعذر إنشاء رمز QR');
+              return;
+            }
+            currentQrUrl = raw;
+            qrPlaceholder.style.display = 'none';
+            qrResultWrap.style.display = 'block';
+            showToast('تم إنشاء رمز QR بنجاح');
+          });
+        }).catch(function () {
+          qrGenerateBtn.disabled = false;
+          showToast('تعذر تحميل مكتبة رمز QR. يرجى التحقق من اتصالك.');
+        });
+      }
+
+      if (qrGenerateBtn) {
+        qrGenerateBtn.addEventListener('click', generateQr);
+      }
+
+      if (qrInput) {
+        qrInput.addEventListener('keydown', function (e) {
+          if (e.key === 'Enter') {
+            e.preventDefault();
+            generateQr();
+          }
+        });
+      }
+
+      if (qrDownloadBtn && qrCanvas) {
+        qrDownloadBtn.addEventListener('click', function () {
+          if (!currentQrUrl) {
+            showToast('يرجى إنشاء رمز QR أولاً');
+            return;
+          }
+          // Render fresh at print size instead of scaling the preview up (keeps edges sharp)
+          const printCanvas = document.createElement('canvas');
+          QRCode.toCanvas(printCanvas, currentQrUrl, Object.assign({ width: 1200 }, QR_OPTS), function (error) {
+            if (error) {
+              showToast('تعذر تحميل الرمز');
+              return;
+            }
+            const link = document.createElement('a');
+            link.href = printCanvas.toDataURL('image/png');
+            link.download = 'محلات-الوليد-QR.png';
+            document.body.appendChild(link);
+            link.click();
+            document.body.removeChild(link);
+            showToast('تم تحميل رمز QR');
+          });
+        });
+      }
+
+      // ===== 7. Scroll reveal =====
+      const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      if ('IntersectionObserver' in window && !reduceMotion) {
+        const targets = document.querySelectorAll(
+          '.social-section .section-label, .social-section .section-heading, .social-card, ' +
+          '.contact-section .section-label, .contact-section .section-heading, .contact-card, ' +
+          '.qr-section, .site-footer'
+        );
+        const io = new IntersectionObserver(function (entries) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('in');
+              io.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.12, rootMargin: '0px 0px -30px 0px' });
+
+        let socialIndex = 0;
+        targets.forEach(function (el) {
+          el.classList.add('reveal');
+          if (el.classList.contains('social-card')) el.style.setProperty('--i', socialIndex++);
+          io.observe(el);
+        });
+      }
+
+    })();
+  </script>
+</body>
+</html>
